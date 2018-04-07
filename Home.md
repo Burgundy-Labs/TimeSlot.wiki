@@ -1,1 +1,1 @@
-Welcome to the Project_Burgundy wiki!
+Welcome to the TimeSlot wiki!
